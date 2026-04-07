@@ -23,6 +23,9 @@ An advanced, contactless musical instrument built with Arduino. This project goe
 
 ---
 
+![theremin](https://github.com/user-attachments/assets/13096d83-ae08-4bb8-840e-73da0beb01d9)
+
+
 ## Technical Deep Dive
 
 ### 1. Data Quantization
